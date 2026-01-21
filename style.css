@@ -349,29 +349,79 @@
 .why-image:hover img {
   transform: scale(1.05);
 }
-
 /* =====================
-   RESPONSIVE
+   PRODUCTS WE ACCEPT
 ===================== */
-@media (max-width: 768px) {
-  .why-section-title {
-    font-size: 32px;
-  }
-
-  .why-subtitle {
-    font-size: 20px;
-  }
-
-  .why-content p {
-    font-size: 16px;
-  }
-
-  .why-recycle {
-    padding: 60px 0;
-  }
+.products-accept {
+  padding: 90px 0;
+  background-color: #ffffff;
 }
 
+/* Shared section title style */
+.section-title {
+  font-size: 40px;
+  font-weight: 800;
+  color: #3b0753;
+}
 
+/* LEFT IMAGE */
+.accept-image {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+}
+
+.accept-image img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.5s ease;
+}
+
+.accept-image:hover img {
+  transform: scale(1.05);
+}
+
+/* RIGHT CONTENT */
+.accept-content h4 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.accept-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.accept-list li {
+  font-size: 16px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #333;
+}
+
+.accept-list li span {
+  color: #3b0753;
+  font-weight: bold;
+}
+
+/* GALLERY */
+.accept-gallery img {
+  width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.accept-gallery img:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
 
 /* =====================
    RESPONSIVE
@@ -404,6 +454,36 @@
   }
    .why-content h2 {
     font-size: 30px;
+  }
+
+  .why-content p {
+    font-size: 16px;
+  }
+
+  .why-recycle {
+    padding: 60px 0;
+  }
+   .section-title {
+    font-size: 30px;
+  }
+
+  .accept-content h4 {
+    font-size: 20px;
+  }
+
+  .products-accept {
+    padding: 60px 0;
+  }
+
+  .accept-gallery .col {
+    margin-bottom: 15px;
+  }
+   .why-section-title {
+    font-size: 32px;
+  }
+
+  .why-subtitle {
+    font-size: 20px;
   }
 
   .why-content p {
