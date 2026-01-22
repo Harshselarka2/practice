@@ -776,7 +776,7 @@
    FOOTER BASE
 ===================== */
 .rms-footer {
-  background: #0f0f14;
+  background: #9999be;
   color: #cfcfd4;
   font-family: inherit;
 }
@@ -888,6 +888,17 @@
   color: #fff;
   transform: translateY(-4px);
   box-shadow: 0 10px 25px rgba(162,45,226,0.4);
+}
+
+/* Center footer logo */
+.footer-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-logo a {
+  display: inline-block;
 }
 
 
